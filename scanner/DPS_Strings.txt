@@ -75,7 +75,7 @@ This User is In the Silent's Community Discord (Bypassing) (firefox.exe):::85194
 This User is In the Galaxy Bypass Discord (Bypassing) (firefox.exe):::851966437501566996
 User Has Ran CCleaner. Check LAV or UAV:::2021/07/16:13:53:13
 User has CCleaner installed:::2021/01/08:09:58:17
-User Has Ran CCleaner. Check LAV or UAV :::2021/07/16:13:55:15
+User Has Ran CCleaner. Check LAV or UAV:::2021/07/16:13:55:15
 Beta_SN Clicker:::2053/09/03:17:40:35
 Phantom String Cleaner:::2020/09/03:19:54:43
 Master Client v1.4.1:::2074/05/21:14:42:28
@@ -110,7 +110,6 @@ Horion Injector:::2050/11/10:11:43:35!0!
 Low Level Cheat:::2021/05/01:06:38:54
 Strike Cheat:::2094/09/20:14:35:10
 Smoke Clicker:::2057/08/05:00:35:05
-notepad clicker:::2017/02/13:00:44:51!320f2!
 Wannacry Client:::2021/01/31:06:05:27
 Euphoria Clicker:::2020/02/16:03:20:05
 Unicorn Cracked:::2050/04/27:15:28:16
@@ -189,16 +188,15 @@ Itami Client:::2020/07/21:00:58:02
 Indigo Client (old Crack):::2017/10/09:18:25:54
 Unkn0w Clicker:::2020/01/26:16:17:47
 THC Client:::2090/02/03:15:04:22
-Creeper Clicker (old):::2019/08/05:9:16:40
+Creeper Clicker (old):::2019/08/05:09:16:40
 Zylowh Client:::2016/07/17:22:06:37
-Melt Client:::2013/04/01:7:08:22
 Indigo Client (new Crack):::2020/04/23:11:27:17
 Lavyy Client 2.0 (Cracked):::2019/08/09:08:30:26
 Meth Clicker:::2017/09/07:02:55:26
 Ecstasy Clicker:::2018/10/21:19:34:21
 Latemod Client:::2019/05/21:16:37:17
 Plow Clicker:::2018/11/03:02:34:55
-Tap Client :::2018/10/10:19:00:42
+Tap Client:::2018/10/10:19:00:42
 Flex v2 Autoclicker:::2019/04/15:12:11:37
 Universal Clien:::2018/06/09:06:47:44
 Mithril Ghost Client:::2018/11/07:21:00:33
@@ -215,7 +213,7 @@ Bahamas Clicker:::2018/01/24:09:23:57
 Laby Clicker:::2055/03/08:00:35:40
 LSD Clicker:::2018/09/04:14:42:13
 Drip X Client:::2019/08/16:16:17:36
-Iridium Clicker :::2018/05/21:20:44:36
+Iridium Clicker:::2018/05/21:20:44:36
 PH0BIA Clicker:::2018/08/07:11:46:02
 Monkey Clicker:::2020/01/23:01:44:14
 Speed AutoClicker:::2013/09/24:10:14:04
@@ -241,15 +239,13 @@ Hydrogen Client:::2019/12/09:17:52:29
 pvp.best Clicker:::2019/02/02:22:13:22
 Hell Client:::2064/03/13:19:44:24
 Grif Clicker:::2019/07/13:22:10:49
-Koid Client:::2020/05/29:6:27:30
 Grand0x Client:::2019/11/30:13:51:20
 Koid Client:::2020/07/22:23:28:56
 Josh Clicker:::2018/03/12:19:09:51
 QQ AutoClicker:::2016/05/08:20:17:30
-Ghetto v2 Client:::2069/08/19:2:03:19
+Ghetto v2 Client:::2069/08/19:02:03:19
 shitty mouse_event Clicker:::2020/06/20:18:59:16
 Avenge Clicker v3:::2020/07/03:13:35:58
-Tawog Client:::2018/08/22:7:49:38
 Uzi Clicker:::2067/04/15:15:31:15
 iGutobreks Client:::2098/10/23:12:51:10
 Badnes(s) Clicker:::2065/06/12:16:32:49
@@ -258,7 +254,7 @@ String Cleaner #1:::2019/05/25:15:32:34
 String Cleaner #2:::2019/05/25:15:32:00
 String Cleaner #3:::2019/05/25:15:27:07
 String Cleaner #4:::2019/05/25:15:30:08
-String Cleaner #5 :::2019/05/25:15:31:29
+String Cleaner #5:::2019/05/25:15:31:29
 String Cleaner #6:::2018/09/23:17:01:28
 String Cleaner #7:::2020/01/05:12:15:27
 String Cleaner #8:::2020/05/16:20:19:46
@@ -278,12 +274,9 @@ Generic Clicker #15:::2019/11/08:23:33:58
 Generic Clicker #16:::2019/10/04:17:19:54
 Generic Clicker #17:::2019/10/06:20:22:46
 Generic Clicker #18:::2019/10/07:19:27:30
-Generic Clicker #19:::2019/10/07:19:27:30!59cb4f!
 Generic Clicker #20:::2019/10/31:21:32:32
-Generic Clicker #21:::2019/10/31:21:32:32!7b6235!
 Generic Clicker #22:::2019/11/01:17:59:39!79eaf4!
 Generic Clicker #23:::2019/11/06:23:38:27!7bb1f8!
-Generic Clicker #24:::2019/11/08:23:33:58!7d2437!
 Generic Clicker #25:::2019/11/22:20:21:37!608bc6!
 Generic Clicker #26:::2019/11/24:18:42:59!7d3449!
 Generic Clicker #27:::2020/03/17:20:34:34
@@ -348,7 +341,6 @@ Generic Clicker #104:::2042/05/29:09:33:43
 Generic Clicker #105:::2093/10/10:16:14:32
 Generic Clicker #106:::2018/09/05:14:35:11
 Generic Clicker #107:::2019/08/06:09:29:08
-Generic Clicker #108:::2019/08/05:09:16:40
 Generic Clicker #109:::2018/07/24:11:25:57
 Generic Clicker #112:::2092/07/03:17:57:45
 Generic Clicker #113:::2055/09/12:14:47:04
@@ -567,7 +559,6 @@ Generic Clicker #420:::2019/04/17:16:03:29
 Generic Clicker #422:::2016/01/16:06:28:01
 Generic Clicker #423:::2052/06/09:23:26:37
 Generic Clicker #424:::2020/06/03:20:14:12
-Generic Clicker #426:::2016/01/24:01:39:0
 Generic Clicker #427:::2020/04/19:14:54:10
 Generic Clicker #428:::2020/04/03:17:34:47
 Generic Clicker #429:::2020/04/17:11:30:16
@@ -580,8 +571,6 @@ Dusk Clicker:::2085/12/15:07:10:36
 Mango Clicker:::2048/02/18:23:55:10
 Mango Clicker:::2093/11/26:07:00:11
 OldMango Clicker:::2045/08/19:08:23:18
-Mango Clicker:::!2048/02/18:23:55:10!0!
-Mango Lite PH Edition:::!2086/06/10:01:00:46!0!
 Mango Clicker 5.1.2:::2048/01/24:10:47:39
 Mango Clicker 5.1.3:::2058/11/12:01:33:08
 Mango Clicker 5.1.4:::2053/02/09:07:36:27
@@ -592,48 +581,6 @@ FiveM Aimbot Cheat:::2021/09/17:09:14:26
 Koid Edit:::2105/08/28:22:24:49
 Lithium Edit:::2097/10/17:11:41:19
 Vroom Edit:::2103/09/26:05:33:38
-2019/01/17:17:12:03:::Generic Clicker #191
-2018/05/28:04:06:55:::Generic Clicker #193
-2018/11/27:10:45:39:::Generic Clicker #194
-2019/03/04:13:58:36:::Generic Clicker #200
-2016/01/15:08:22:50:::Generic Clicker #201
-2093/11/01:06:07:36:::Generic Clicker #203
-2019/04/24:16:38:12:::Generic Clicker #204
-2018/06/02:05:26:04:::Generic Clicker #205
-2019/22/01:17:09:30:::Generic Clicker #206
-2019/07/29:15:51:29:::Generic Clicker #207
-2019/07/24:11:42:52:::Generic Clicker #208
-2016/05/20:05:44:59:::Generic Clicker #209
-2019/07/29:15:51:29:::Generic Clicker #210
-2019/07/24:11:42:52:::Generic Clicker #211
-2018/06/02:05:26:04:::Generic Clicker #212
-2019/03/05:08:08:05:::Generic Clicker #213
-2019/05/06:16:05:41:::Generic Clicker #214
-2018/05/22:00:29:17:::Generic Clicker #215
-2018/02/20:03:38:27:::Generic Clicker #216
-2018/06/13:02:10:58:::Generic Clicker #217
-2083/12/05:08:54:36:::Generic Clicker #218
-2048/07/18:20:37:00:::Generic Clicker #219
-2019/04/04:16:27:31:::Generic Clicker #220
-2019/02/19:13:51:32:::Generic Clicker #222
-2019/03/08:23:49:57:::Generic Clicker #223
-2019/01/25:14:30:50:::Generic Clicker #224
-2019/01/08:21:07:07:::Generic Clicker #225
-2019/05/16:23:12:04:::Generic Clicker #226
-2018/11/24:17:18:59:::Generic Clicker #227
-2010/10/13:15:15:12:::Generic Clicker #228
-2016/03/27:01:17:22:::Generic Clicker #229
-2016/08/11:19:52:40:::Generic Clicker #230
-2017/01/26:11:38:20:::Generic Clicker #231
-2016/06/14:15:35:10:::Generic Clicker #232
-2016/04/18:16:56:55:::Generic Clicker #233
-2015/12/27:05:38:55:::Generic Clicker #234
-2018/10/13:03:15:45:::Generic Clicker #235
-2019/10/03:14:49:31:::Generic Clicker #236
-2019/09/29:16:44:27:::Generic Clicker #237
-2019/02/09:18:14:33:::Generic Clicker #238
-2054/04/03:00:29:59:::Generic Clicker #239
-2048/03/13:19:13:31:::Generic Clicker #240
 Red Engine FiveM Cheat:::2021/09/19:13:02:42
 Mango Clicker Edit:::2068/09/09:20:23:59
 Generic Koid:::2020/06/10:09:43:47
@@ -645,7 +592,7 @@ ProjectYX ScriptHook:::2022/10/23:11:46:08
 Astaroth Bypass:::2022/10/14:21:34:30
 ImDisk Detected:::imdisk
 Degeo:::2022/01/04:02:23:48
-Bullet Damage :::2018/02/01:19:43:01
+Bullet Damage:::2018/02/01:19:43:01
 Degeo:::2022/11/11:14:32:22
 Stringless:::2083/09/17:08:33:11
 Katana:::2022/10/02:17:15:03
@@ -668,19 +615,15 @@ Monster Menu:::2022/09/30:10:45:22
 RedEngine:::2023/01/10:22:47:54
 ProjectLoader:::2022/12/28:01:38:18
 IObit Unlocker Detected:::2022/08/17:07:33:25
-EULEN DETECT DPS:::!2022/10/01:13:44:55!
 Skript Build Detected:::!2023/02/10:05:18:04!
 Skript Build Detected:::!2023/02/12:13:18:29!
-Gosth Inject!:::!2023/01/22:01:40:53!0!
 Gosth Build Found:::!2023/01/22:01:40:53!
 Eventvwr Clear threads:::!2022/12/14:01:42:45!
-Iobit Unlocker Detected:::!2022/08/17:07:33:25!
 Cuutie Detected:::2023/01/31:03:48:41
 CombatProject Detect:::2022/12/29:22:57:45
 ProjectLoader Em Uso:::2023/02/22:15:15:16
 Undetect Bypass:::!2023/02/11:23:24:31!a3dd2d!
 RedEngine (DPS):::2023/02/23:14:13:33
-Gosth:::2023/01/22:01:40:53
 Skript:::2023/01/12:04:48:55
 Skript:::2022/12/28:14:39:24
 Gosth:::2022/12/27:20:32:17
@@ -709,10 +652,7 @@ osf mount (criar disco):::2022/06/06:18:18:27
 imdisk (criar disco):::2021/10/30:15:32:32
 imdisk (criar disco):::0x21000
 "bypass" asgard free:::2022/07/01:16:01:03
-asgard:::!2021/03/16:07:19:45!
-Red Engine detect instance:::!2023/02/23:14:13:33!
-Monster Menu (Detected):::!2022/09/30:10:45:22!
-Red engine execute instance :::!2023/03/03:20:14:27!
+Red engine execute instance:::!2023/03/03:20:14:27!
 Skript.gg:::2023/04/24:17:39:46
 loader:::2023/03/28:14:30:36
 ExenMax:::2023/04/18:18:08:10
@@ -731,15 +671,15 @@ SilenceV2 Free hile (DPS):::2024/06/12:14:59:19
 Tz project v3.5 yeni(DPS):::2024/12/23:15:14:02
 0x32 Free Hile(Dps):::2023/03/11:14:46:52
 Cobra Free Hile(Dps):::2024/07/08:18:17:51
-Tzx:::2023/08/07/21:11:28
-TZ:::2023/08/06/00:31:29
-Hx Cheats:::2023/08/29/17:36:27
-Free External:::2023/03/11/17:46:52
-Eulen :::2023/08/24/23:07:46
-Gosth:::2023/08/19/04:04:31
-Cobra :::2023/09/13/03:34:54
+Tzx:::2023/08/07:21:11:28
+TZ:::2023/08/06:00:31:29
+Hx Cheats:::2023/08/29:17:36:27
+Free External:::2023/03/11:17:46:52
+Eulen:::2023/08/24:23:07:46
+Gosth:::2023/08/19:04:04:31
+Cobra:::2023/09/13:03:34:54
 Cobra:::2023/09/13:00:34:54
-Generic Loader :::2023/08/24:20:07:46
+Generic Loader:::2023/08/24:20:07:46
 0x64 Dps:::2023/09/09:01:14:13
 Bypass Pedrin (DPS):::!2023/05/28:20:23:14!
 Stopped Bypass (DPS):::!2089/12/21:12:15:58!
@@ -754,17 +694,16 @@ Bypass Buckz (DPS):::!2089/03/14:23:38:11!
 Bypass (DPS):::!2022/10/18:17:51:38!
 Bypass (DPS):::!2022/10/18:17:49:28!
 Bypass (DPS):::!2022/10/18:17:50:45!
-0x64:::2023/09/16/23:16:41
+0x64:::2023/09/16:23:16:41
 Immoral Cheats:::2023/07/13:17:18:29
 test USB Oblivion:::2021/11/29:17:36:29
-Tz::: 905196639445192704
+Tz:::905196639445192704
 vshop:::1134555236632109187
-tz :::https://tzproject.com
+tz:::https://tzproject.com
 88cheats test:::2024/03/16:13:29:49
 hx loader new 27.4.24:::2024/04/15:21:03:39
-Skript:::2022/12/17:00<:11:1164048677451595807>46
-2024/02/13:05:21:10:::0x1256000
-OSFMountDisk ::::OSFMount
+Testo (file size):::0x1256000
+OSFMountDisk:::OSFMount
 HIDER:::visualsettings.bat
 HIDER:::https://cdn.discordapp.com/attachments/1110925852331474977/1111430722352336907/AI_Hider_by_GSFF.rar
 HIDER:::AI_Hider_by_GSFF.rar
@@ -777,30 +716,24 @@ susano.re:::2044/10/11:13:35:05
 redEngine Auth:::https://discord.com/oauth2/authorize?client_id=806056863653036063&redirect_uri=https%3A%2F%2Fredengine.eu%2Fclientarea%2Fdiscord%2Faccess-token&response_type=code&scope=identify+guilds+guilds.join
 Imdisk:::2021/10/30:15:33:09
 Purity:::2100/01/17:19:52:37
-Purity:::2100/01/17:19:52:37	Severe
 Lsass Cleaner:::Lsass Cleaner
-Bleach Bit:::2021/11/13:21<:10:1164048675195072513>48
 Bleach Bit:::2021/11/13:21:10:48
-Redengine:::2022/09/01:17<:11:1164048677451595807>11
-Monster Menu (Detected):::2022/09/30:10:45:22!
 Susano.re Hile:::1997/03/04:05:00:52
 Susano.re:::2096/12/05:10:36:10
 Susano.re:::2076/01/29:15:06:16
 Susano.re:::2007/09/27:03:43:52
 Hile saklama:::2044/03/25:07:26:52
 Skript.gg:::2024/01/11:09:21:13
-loader.exe :::2024/02/12:22:48:27
+loader.exe:::2024/02/12:22:48:27
 USBDeview:::2024/01/19:10:28:33
 Ruyzaq:::2024/02/07:19:09:08
-VPN FOUND:::    2023/09/06:09:20:39
+VPN FOUND:::2023/09/06:09:20:39
 External Cheat FiveM:::2024/01/27:12:07:24
 Testo:::2024/02/13:05:21:10
-Clientname:::testo   2024/02/13:05:21:10
-Client Name::: https://hxcheats.com/usercp/loader.exe
+Client Name:::https://hxcheats.com/usercp/loader.exe
 Stopped Bypass:::!2022/06/07:13:38:58
 clientname:::efootball.exe
-IObit Unlocker Detected:::2022/08/17:07:33:25!
-redEngine on PC found :::2024/02/21:21:49:07
+redEngine on PC found:::2024/02/21:21:49:07
 HXSoftwares:::2024/02/23:02:43:18
 Susano.re HWID Changing tool:::2041/03/22:17:41:29
 TZX {NEW}:::2024/01/20:11:56:54
@@ -872,6 +805,7 @@ Red Engine:::0x1ff3000
 Monster Menu:::0x126000
 RedEngine:::0x2162000
 Vape V4:::2025/09/09:17:11:33
-Vape4DLL.dll:::2025/09/09:17:11:33
 Vape V4:::0x74002fa30
 Drip Lite:::2025/02/02:14:39:05
+Grim Client loader found in DPS:::!2026/10/23:12:45:04!0!
+Loop Clicker:::2022/05/13:11:27:28
